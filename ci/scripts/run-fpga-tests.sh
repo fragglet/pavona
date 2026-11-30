@@ -51,6 +51,7 @@ tar xzf ${BIT_SRC} -C ${BIT_CACHE_DIR}
     --define DISABLE_VERILATOR_BUILD=true \
     --repo_env BITSTREAM="--offline --list ${COMMIT}" \
     --nokeep_going \
+    --runs_per_test=10 \
     --test_output=all \
     --build_tests_only \
     --define "$fpga"=lowrisc \

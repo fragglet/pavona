@@ -56,6 +56,7 @@ printf "%s\n"              \
     --//hw/top="${top}"                                \
     --build_tests_only=false                           \
     --test_output=errors                               \
+    --runs_per_test=10 \
     --define DISABLE_VERILATOR_BUILD=true              \
     --test_tag_filters=broken,-verilator,-dv,-silicon \
     --target_pattern_file="$target_pattern_file"
