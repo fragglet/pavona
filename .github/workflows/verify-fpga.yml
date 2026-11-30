@@ -57,7 +57,7 @@ jobs:
           # Get test tag filters.
           tag_filters="${{ inputs.tag_filters }}"
           if ${{ inputs.add_default_filters }}; then
-            tag_filters+=",-manual,-broken,-skip_in_ci"
+            tag_filters+=",-manual,broken,-skip_in_ci"
           fi
           # Find and display tests that did not run:
           ./ci/scripts/run-bazel-test-query.sh all_fpga.txt $tag_filters ${{ inputs.timeout_filters }} //... @manufacturer_test_hooks//...

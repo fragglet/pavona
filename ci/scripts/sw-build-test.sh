@@ -48,7 +48,7 @@ printf "%s\n"              \
     --//hw/top="${top}"                          \
     --build_tests_only=false                     \
     --define DISABLE_VERILATOR_BUILD=true        \
-    --test_tag_filters=-broken,-verilator,-dv    \
+    --test_tag_filters=broken,-verilator,-dv    \
     --target_pattern_file="$target_pattern_file"
 
 # Run software unit tests.
@@ -57,5 +57,5 @@ printf "%s\n"              \
     --build_tests_only=false                           \
     --test_output=errors                               \
     --define DISABLE_VERILATOR_BUILD=true              \
-    --test_tag_filters=-broken,-verilator,-dv,-silicon \
+    --test_tag_filters=broken,-verilator,-dv,-silicon \
     --target_pattern_file="$target_pattern_file"

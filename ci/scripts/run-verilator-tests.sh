@@ -44,7 +44,7 @@ fi
     --test_timeout=2400,2400,4000,-1 \
     --local_test_jobs=8 \
     --local_resources=cpu=8 \
-    --test_tag_filters=verilator,-broken \
+    --test_tag_filters=verilator,broken \
     --test_output=errors \
     --//hw:verilator_options=--threads,1 \
     --//hw:make_options=-j,8 \
